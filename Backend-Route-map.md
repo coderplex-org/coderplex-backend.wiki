@@ -4,8 +4,9 @@
 - Create resolvers for interacting with these models
 - Create authentication service for IAM
 
-# Week 1
-Tasks for this week
+# v1
+Release date : 28th July, 2018
+Tasks :
 - Setup Prisma Server
 - Define Data models
   - User model
