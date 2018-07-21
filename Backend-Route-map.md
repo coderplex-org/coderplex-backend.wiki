@@ -1,8 +1,6 @@
 # Overview
-- Setup Prisma server /w database
-- Define data models
-- Create resolvers for interacting with these models
-- Create authentication service for IAM
+- [Create authentication with GitHub and LinkedIn](https://github.com/coderplex/coderplex/wiki/User-Stories#login--register-coderplexorglogin)
+- [Public Profiles](https://github.com/coderplex/coderplex/wiki/User-Stories#details-required) 
 
 # v1
 Release date : 28th July, 2018
