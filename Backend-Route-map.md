@@ -1,14 +1,11 @@
-Coderplex Backend
-
-Overview
+# Overview
 - Setup Prisma server /w database
 - Define data models
 - Create resolvers for interacting with these models
 - Create authentication service for IAM
-Week 1
 
+# Week 1
 Tasks for this week
-
 - Setup Prisma Server
 - Define Data models
   - User model
