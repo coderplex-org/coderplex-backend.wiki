@@ -5,7 +5,7 @@
 # v1
 Release date : 28th July, 2018
 Tasks :
-- Setup Prisma Server
+- Setup Apollo Server
 - Define Data models
   - User model
   - Project model
